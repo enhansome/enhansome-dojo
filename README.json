@@ -946,7 +946,7 @@
             "open_issues": 86,
             "owner": "tastejs",
             "repo": "todomvc",
-            "stars": 28979,
+            "stars": 28980,
             "topics": []
           },
           "first_seen": "2026-08-28T17:43:02.681Z"
@@ -1231,7 +1231,7 @@
             "open_issues": 52,
             "owner": "sorrycc",
             "repo": "awesome-javascript",
-            "stars": 35033,
+            "stars": 35036,
             "topics": []
           },
           "first_seen": "2026-08-28T17:43:02.681Z"
@@ -1278,7 +1278,7 @@
                 "open_issues": 102,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 546011,
+                "stars": 546666,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1302,10 +1302,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-05T23:20:38Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "jnv",
                 "repo": "lists",
-                "stars": 11693,
+                "stars": 11696,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1329,10 +1329,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2024-07-31T23:19:05Z",
-                "open_issues": 28,
+                "open_issues": 29,
                 "owner": "emijrp",
                 "repo": "awesome-awesome",
-                "stars": 3255,
+                "stars": 3254,
                 "topics": [
                   "awesome",
                   "awesome-list"
@@ -1353,7 +1353,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2023-11-13T08:33:34Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "erichs",
                 "repo": "awesome-awesome",
                 "stars": 299,
@@ -1374,7 +1374,7 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2024-10-16T11:44:37Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "bradoyler",
                 "repo": "awesome-all",
                 "stars": 239,
@@ -1389,7 +1389,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:25:19.810Z",
+    "last_updated": "2026-12-03T05:38:15.823Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Dojo JavaScript Toolkit libraries, resources and other shiny things.",
