@@ -1,6 +1,6 @@
 # Awesome Dojo with stars
 
-[<img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18">](https://github.com/sindresorhus/awesome) ⭐ 546,666 | 🐛 102 | 📅 2026-09-02
+[<img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18">](https://github.com/sindresorhus/awesome) ⭐ 562,922 | 🐛 101 | 📅 2026-09-02
 [![CCO License](https://img.shields.io/badge/license-CC0-blue.svg?style=plastic "CC0 License")](#contributing-and-license)
 [![Project Maintained](https://img.shields.io/badge/project-maintained-brightgreen.svg?style=plastic "Project Maintained")](https://github.com/petk/awesome-dojo/commits/master)
 [![Build Status](https://img.shields.io/travis/petk/awesome-dojo/master.svg)](https://travis-ci.org/petk/awesome-dojo)
@@ -31,7 +31,7 @@ Inspired by the `awesome-*` trend on GitHub.
 * [Roadmap](https://github.com/dojo/meta/wiki/Roadmap) ⭐ 226 | 🐛 24 | 📅 2023-09-27 Dojo Roadmap (all versions)
 * [Dojo Meta](https://github.com/dojo/meta) ⭐ 226 | 🐛 24 | 📅 2023-09-27 - Dojo 2 contribution and coding guidelines
 * [Reference guide](https://github.com/dojo/docs) ⭐ 92 | 🐛 4 | 🌐 JavaScript | 📅 2023-09-26 - <http://dojotoolkit.org/reference-guide/1.10/>
-* [Dojo Website](https://github.com/dojo/dojo-website) ⭐ 6 | 🐛 14 | 🌐 JavaScript | 📅 2024-12-08 - Website for Dojo Toolkit 1.x to 2.x transition
+* [Dojo Website](https://github.com/dojo/dojo-website) ⭐ 6 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-28 - Website for Dojo Toolkit 1.x to 2.x transition
 * [API](http://dojotoolkit.org/api/) - API reference for Dojo Toolkit
 * [Blog](http://dojotoolkit.org/blog/) - Dojo Toolkit Blog
 * [Demos](http://demos.dojotoolkit.org/demos/) - Dojo Toolkit Demos
@@ -131,7 +131,7 @@ Inspired by the `awesome-*` trend on GitHub.
 
 ## Applications
 
-* [todomvc](https://github.com/tastejs/todomvc) ⭐ 28,980 | 🐛 86 | 🌐 JavaScript | 📅 2026-06-06 - Helping you select an MV\* framework - todo app examples
+* [todomvc](https://github.com/tastejs/todomvc) ⭐ 28,980 | 🐛 90 | 🌐 JavaScript | 📅 2026-06-06 - Helping you select an MV\* framework - todo app examples
 * [Dojo2 Example](https://github.com/dojo/examples) ⭐ 76 | 🐛 4 | 🌐 TypeScript | 📅 2023-09-26 - Dojo 2 Examples
 * [AuShada](https://github.com/dreaswar/AuShadha) ⭐ 75 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2018-08-17 - Django and Dojo application for Electronic Medical Records (EMR) and Public Health Management
 * [Dojo Demo](https://github.com/rmurphey/dojo-demo) ⭐ 54 | 🐛 2 | 🌐 JavaScript | 📅 2011-07-13 - Dojo demo
@@ -183,14 +183,14 @@ Inspired by the `awesome-*` trend on GitHub.
 
 ## Other Awesome Lists
 
-* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,036 | 🐛 52 | 📅 2026-11-26 - awesome JavaScript list
-* [awesome-javascript-books](https://github.com/heatroom/awesome-javascript-books) ⭐ 130 | 🐛 1 | 📅 2018-10-13 - awesome JavaScript books
+* [awesome-javascript](https://github.com/sorrycc/awesome-javascript) ⭐ 35,028 | 🐛 33 | 📅 2026-12-19 - awesome JavaScript list
+* [awesome-javascript-books](https://github.com/heatroom/awesome-javascript-books) ⭐ 129 | 🐛 1 | 📅 2018-10-13 - awesome JavaScript books
 * awesome lists:
-  * [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,666 | 🐛 102 | 📅 2026-09-02 - awesome list
-  * [lists](https://github.com/jnv/lists) ⭐ 11,696 | 🐛 16 | 📅 2026-11-05 - awesome lists
-  * [awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,254 | 🐛 29 | 📅 2024-07-31 - awesome list
-  * [awesome-awesome](https://github.com/erichs/awesome-awesome) ⭐ 299 | 🐛 4 | 📅 2023-11-13 - awesome lists
-  * [awesome-all](https://github.com/bradoyler/awesome-all) ⭐ 239 | 🐛 2 | 🌐 HTML | 📅 2024-10-16 - awesome lists
+  * [awesome](https://github.com/sindresorhus/awesome) ⭐ 562,922 | 🐛 101 | 📅 2026-09-02 - awesome list
+  * [lists](https://github.com/jnv/lists) ⭐ 11,756 | 🐛 39 | 📅 2026-11-05 - awesome lists
+  * [awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,257 | 🐛 29 | 📅 2024-07-31 - awesome list
+  * [awesome-awesome](https://github.com/erichs/awesome-awesome) ⭐ 300 | 🐛 4 | 📅 2023-11-13 - awesome lists
+  * [awesome-all](https://github.com/bradoyler/awesome-all) ⭐ 240 | 🐛 2 | 🌐 HTML | 📅 2024-10-16 - awesome lists
   * [GetAwesomeness](https://getawesomeness.herokuapp.com/) - awesome lists
 
 [Back to top](#awesome-dojo)
@@ -207,4 +207,4 @@ To the extent possible under law, [Peter Kokot](https://github.com/petk) has wai
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
